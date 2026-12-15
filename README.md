@@ -42,6 +42,7 @@ R2=39 KΩ
 <img width="548" height="416" alt="image" src="https://github.com/user-attachments/assets/f741280b-b7e5-4dfb-8fb2-5f4c28cfb968" />
 
 # PRACTICAL GRPAH:
+<img width="837" height="1280" alt="image" src="https://github.com/user-attachments/assets/54c8f5dc-969f-4c42-994e-99bf94dc6a89" />
 
 # TABULATION:
 
