@@ -2,7 +2,7 @@
 # AIM:
 To design the Schmitt trigger circuit using Op-amp IC 741.
 # APPARATUS REQUIRED:
-| S.No | Name of the Apparatus                          | Range        | Quantity |
+| S.No | Name of the Apparatus                         | Range       | Quantity |
 |------|-----------------------------------------------|-------------|----------|
 | 1    | Function Generator                            | 3 MHz       | 1        |
 | 2    | DSO                                           | 30 MHz      | 1        |
@@ -41,11 +41,7 @@ R2=39 KΩ
 # MODEL GRAPH:
 <img width="548" height="416" alt="image" src="https://github.com/user-attachments/assets/f741280b-b7e5-4dfb-8fb2-5f4c28cfb968" />
 
-
 # PRACTICAL GRPAH:
-
-<img width="1600" height="717" alt="image" src="https://github.com/user-attachments/assets/a98ee3e2-db18-4ef2-980e-8630ce7f883e" />
-
 
 # TABULATION:
 
