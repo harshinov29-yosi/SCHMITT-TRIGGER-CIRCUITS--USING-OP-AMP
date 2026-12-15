@@ -37,6 +37,7 @@ R2=39 KΩ
 
 # CICUIT DIAGRAM:
 <img width="596" height="422" alt="image" src="https://github.com/user-attachments/assets/8a8c3132-5c84-41ea-965e-e5ebd23c1eda" />
+
 # MODEL GRAPH:
 <img width="548" height="416" alt="image" src="https://github.com/user-attachments/assets/f741280b-b7e5-4dfb-8fb2-5f4c28cfb968" />
 
